@@ -72,7 +72,7 @@ cliper_obj <- Create_Signac_CLIPER_obj(
 
 out <- Run_CLIPER(
   cliper_obj = cliper_obj,
-  gene_list = c("CREM", "PTGER4"),
+  gene_list = c("KCNJ10"),
   gr_anno = Signac::Annotation(obj)
 )
 ```
@@ -184,7 +184,7 @@ high_confidence <- subset(
 library(CLIPER)
 library(Signac)
 
-brain_signac <- readRDS("path/to/cliper_merged.rds")
+brain_signac <- readRDS("path/to/brain_signac.rds")
 anno_obj <- Annotation(brain_signac)
 
 plot_cliper_p2g(
