@@ -53,6 +53,8 @@ if (!requireNamespace("remotes", quietly = TRUE)) {
 remotes::install_github("CHPGenetics/CLIPER")
 ```
 
+Installation of CLIPER takes approximately 3 seconds on a Linux-based computer with all required R package dependencies pre-installed. Additional time may be required when installing dependencies for the first time.
+
 ## Usage example
 
 Starting from a Signac object with paired RNA and ATAC data and gene annotations:
@@ -205,3 +207,15 @@ The Signac object should contain the ATAC fragment information needed for covera
 
 
 At the **KCNJ10** locus, the example highlights a high-PPIP positive peak–gene association in astrocytes, alongside accessibility tracks and gene annotations. PPIP point height represents posterior inclusion probability and point color represents the posterior mean effect; the expression dots show scaled average expression by color and the percentage of expressing cells by size.
+
+## System requirements
+
+CLIPER (version 0.1.0) requires R (>= 4.1.0). Software dependencies are specified in the DESCRIPTION file and include packages from CRAN, Bioconductor, and GitHub. A compatible C++ compiler is required for the Rcpp-based implementation.
+
+### Tested environment
+
+CLIPER has been developed and tested on Red Hat Enterprise Linux (RHEL) 9.6 (64-bit, x86_64) using R version 4.6.0. All required R package dependencies are specified in the `DESCRIPTION` file. Detailed information on the tested software environment and R package versions is provided in `sessionInfo.txt`.
+
+### Hardware requirements
+
+CLIPER is designed to run on standard CPU-based computers. No GPU or specialized hardware is required for the demonstration dataset. Large-scale analyses can be accelerated using parallel processing on multicore computers or high-performance computing clusters.
