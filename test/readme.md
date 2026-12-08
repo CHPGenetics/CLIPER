@@ -1,1 +1,0 @@
-CLIPER obj
